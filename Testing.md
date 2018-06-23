@@ -11,8 +11,6 @@ Step-3# After we are ready with the test scenarios, our focus shifts on “How�
 
 With all this done we are ready for testing.
 
- 
-
 Q-2# What Are The Key Elements In A Bug Report?
 Ans# An ideal bug report should contain the following key points.
 
@@ -120,5 +118,153 @@ Testing the complete application using an optimized number of test cases.
 Planning test cases for other stages of testing like Regression, Release, and Performance testing.
  
 
+Application lifecycle management (ALM) is the supervision of a software application from its initial planning through retirement. It also refers to how changes to an application are documented and tracked.
+HP ALM (Application Life Cycle Management) is a web based tool that helps organizations to manage the application lifecycle right from project planning, requirements gathering, until Testing & deployment, which otherwise is a time-consuming task.
 
+Software Testing Life Cycle (STLC) is the testing process which is executed in systematic and planned manner. In STLC process, different activities are carried out to improve the quality of the product.
+
+here are different phases in STLC which are given below:
+Requirement analysis.
+Test Planning.
+Test case development.
+Environment Setup.
+Test Execution.
+Test Cycle Closure.
+
+Software Development Life Cycle(SDLC) Vs Software Test Life Cycle(STLC) ... SDLC is Software Development LifeCycle, it is a systematic approach to develop a software. The process of testing a software in a well planned and systematic way is known as software testing life cycle(STLC)
+hat is Agile Testing?
+
+Ans. Agile Testing is a practice that a QA follows in a dynamic environment where testing requirements keep changing according to the customer needs. It is done parallel to the development activity where testing team receives frequent small codes from the development team for testing.
+
+What is the difference between burn-up and burn-down chart?
+
+Ans. Burn-up and burn-down charts are used to keep track the progress of the project.
+
+Burn-up charts represent how much work has been completed in any project whereas Burn-down chart represents the remaining work in a project.
+
+Define the roles in Scrum?
+
+Ans. There are mainly three roles that a Scrum team have:
+
+Project Owner – who has the responsibility of managing product backlog. Works with end users and customers and provide proper requirement to the team to build the proper product.
+Scrum Master – who works with scrum team to make sure each sprint gets complete on time. Scrum master ensure proper work flow to the team.
+Scrum Team – Each member in the team should be self-organized, dedicated and responsible for high quality of the work.
+
+What is Product backlog & Sprint Backlog?
+Ans. Product backlog is maintained by the project owner which contains every feature and requirement of the product.
+
+Sprint backlog can be treated as subset of product backlog which contains features and requirements related to that particular sprint only.
+
+Explain Velocity in Agile?
+Ans. Velocity is a metric that is calculated by addition of all efforts estimates associated with user stories completed in a iteration. It predicts how much work Agile can complete in a sprint and how much time will require to complete a project.
+
+Explain Pair Programming and its benefits?
+Ans. Pair programming is a technique in which two programmer works as team in which one programmer writes code and other one reviews that code. They both can switch their roles.
+Benefits:
+Improved code quality: As second partner reviews the code simultaneously, it reduces the chances of mistake.
+Knowledge transfer is easy: One experience partner can teach other partner about the techniques and codes.
+
+Explain the difference between traditional Waterfall model and Agile testing?
+Ans. Agile testing is done parallel to the development activity whereas in traditional waterfall model testing is done at the end of the development.
+As done in parallel, agile testing is done on small features whereas in waterfall model testing is done on whole application.
+
+What is re-factoring?
+Ans. Modification of the code without changing its functionality to improve the performance is called re-factoring.
+
+Explain the Iterative and Incremental Development in Agile?
+Ans. Iterative Development: Software is developed and delivered to customer and based on the feedback again developed in cycles or release and sprints. Say in Release 1 software is developed in 5 sprints and delivered to customer. Now customer wants some changes, then development team plan for 2nd release which can be completed in some sprints and so on.
+Incremental Development:Software is development in parts or increments. In each increment a portion of the complete requirement is delivered.
+
+How do you deal when requirements change frequently?
+Ans. This question is to test the analytical capability of the candidate. Answer can be-
+Work with PO to understand the exact requirement to update test cases. Also understand the risk in changing the requirement. Apart from this one should be able to write generic test plan and test cases. Don’t go for the automation until requirements are finalized.
+
+ What qualities should a good Agile tester have?
+Agile tester should be able to understand the requirements quickly.
+Agile tester should know Agile concepts and principals.
+As requirements keep changing, he should understand the risk involve in it.
+Agile tester should be able to prioritize the work based on the requirements.
+Communication is must for a Agile tester as it requires a lot of communication with developers and business associates.
+
+What is difference between Epic, User stories & Tasks?
+Ans. User Stories:User Stories defines the actual business requirement. Generally created by Business owner.
+Task: To accomplish the business requirements development team create tasks.
+Epic: A group of related user stories is called an Epic.
+
+What is a Task board in Agile?
+Ans. Task board is dash board which shows progress of the project. It contains:User Story: which has the actual business requirement.
+To Do: Tasks that can be worked on.
+In Progress: Tasks in progress.
+To Verify: Tasks pending for verification or testing
+Done: Completed tasks.
+
+What is Test Driven Development (TDD)?
+Ans. It is Test-first development technique in which we add a test first before we write a complete production code. Next we run the test and based on the result refactor the code to fulfill the test requirement.
+
+How QA can add a value to an agile team?
+Ans. QA can provide a value addition by thinking differently about the various scenarios to test a story. They can provide quick feedback to the developers whether new functionality is working fine or not.
+
+How QA can add a value to an agile team?
+Ans. QA can provide a value addition by thinking differently about the various scenarios to test a story. They can provide quick feedback to the developers whether new functionality is working fine or not.
+
+What is Scrum ban?
+Ans. It is a software development model which is combination of scrum and kanban. Scrumban is considered for maintenance projects in which there are frequent changes or unexpected user stories. It can reduce the minimum completion time for user stories.
+
+What is Zero sprint in Agile?
+Ans. It can be defined as pre step to the first sprint. Activities like setting development environment, preparing backlog etc needs to be done before starting of the first sprint and can be treated as Sprint zero.
+
+What is Spike?
+Ans. There may be some technical issues or design problem in the project which needs to be resolved first. To provide the solution of these problem “Spikes” are created. Spikes are of two types- Functional and Technical.Name some Agile quality strategies.
+
+Ans. Some Agile quality strategies are-
+Re-factoring
+Small feedback cycles
+Dynamic code analysis
+Iteration
+What is importance of daily stand up meeting?
+Ans. Daily stand up meeting is essential for any team in which-
+Team discuss about how much work has been completed.
+What are the plans to resolve technical issues.
+What steps need to done to complete the projects etc.
+How the velocity of sprint is measured?
+Ans. If capacity is measured as a percentage of a 40 hours weeks then completed story points * team capacity
+If capacity is measured in man hours then Completed story points / team capacity
+
+1) How long the scrum cycle last?
+Ans. 1) Basically, Scrum cycle depends on the project size and the team size. Team size may vary from 3 members to 9 members.  Normally it takes 3 to 4 weeks to complete a scrum sprint. On an average, a scrum sprint ends in 4 weeks.
+What is the scrum of scrums?
+Ans. 2) Suppose there are  7 teams working on a project and each team has  7 members. Each team leads its own particular scrum meeting. Now to coordinate among the teams a separate meeting has to be organized, that meeting is called Scrum of Scrums.
+
+What are the principles of agile testing?
+Ans. 7) Some major principles of agile testing are:
+Customer satisfaction
+Bug-free clean code
+Changes are welcome by customer
+Whole team business people and developers work collectively
+Instead of lengthy documentation, focus on essence
+It focuses on face to face conversation
+It promotes sustainable development
+
+n what way does agile testing(development) methodology differ from the other testing(development) methodologies?
+Ans. 11) In Agile methodology, the code is broken into small parts and at a time, only that particular code is worked or tested. Continuous communication on the particular code part is done by a team so that the focus is only on that particular code. This makes the agile process more flexible and focused.
+
+hat is sprint burn down chart?
+
+Ans. 18) A graph used to describe no. of implemented / non-implemented sprint in scrum cycle.
+
+Q.19) What is Release burn down chart?
+
+Ans.19) Graph used to depict the pending release which was earlier planned is called Release burn down the chart.
+
+Q.20) What is defect burn down chart?
+
+Ans.20) No. of defect identified and removed is represented by the defect burn down chart
+
+Q.21) What is sprint planning meeting?
+
+Ans. 21) Sprint planning meeting is joined by all entities like scrum master, product owner and whole scrum team where they discuss the priority features of the team and product backlog items.
+
+Q.22) What is Sprint Retrospective meeting?
+
+Ans.22) This is mostly the last part of the sprint or may be done after sprint review meeting. Scrum master and the whole team participate in it, they discuss ‘ what was good during the sprint’,’ what was bad’,’ what needs to be improved’. It generally lasts for 2-3 hrs.
 
