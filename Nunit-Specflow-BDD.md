@@ -438,3 +438,83 @@ public class Hooks {
 Note: @After will be executed even though the scenario is failed. @Before will be executed before ‘Background’ steps in the feature file.
 
 
+
+TestPage testPageIn = new TestPage(_driver);
+ScenarioContext.Current.Set<TestPage>(testPageIn);
+var testPageOut = ScenarioContext.Current.Get<TestPage>();
+
+
+irst tag you feature file to indicate that a particular feature needs WatiN like that:
+
+Feature: Save Proportion Of Sample Pool Required
+  As an <User> 
+  I want to <Configure size of the Sample required> 
+  so that <I can advise the deployment team of resourcing requirments>.
+
+  @WatiN
+  Scenario: Save valid sample size mid range
+  Given the user enters 10 as sample size
+  When the user selects save
+  Then the value is stored
+And then decorate the BeforeScenario binding with an attribute that indicates the tag:
+
+[BeforeScenario("WatiN")]
+public void BeforeScenario()
+{
+  ...
+}
+This BeforeScenario method will then only be called for the features that use WatiN.
+
+
+
+[Given(@"I am logged in")]
+public void GivenIAmLoggedIn()
+{
+     Given("I am on the index page");
+     When("I enter my unsername nad password");
+     And("I click the login button");
+     incStepCount();
+}
+
+
+
+FindsBy(How = How.Id, Using = "sb_form_q")]
+public IWebElement SearchBox { get; set; }
+
+[TestClass]
+public class SearchEngineTests
+{
+    public IWebDriver Driver { get; set; }
+    public WebDriverWait Wait { get; set; }
+
+    [TestInitialize]
+    public void SetupTest()
+    {
+        this.Driver = new FirefoxDriver();
+        this.Wait = new WebDriverWait(this.Driver, TimeSpan.FromSeconds(30));
+    }
+
+    [TestCleanup]
+    public void TeardownTest()
+    {
+        this.Driver.Quit();
+    }
+
+    [TestMethod]
+    public void SearchTextInSearchEngine_First()
+    {
+        SearchEngineMainPage searchEngineMainPage = new SearchEngineMainPage(this.Driver);
+        searchEngineMainPage.Navigate();
+        searchEngineMainPage.Search("Automate The Planet");
+        searchEngineMainPage.ValidateResultsCount("264,000 RESULTS");
+    }
+}
+
+
+
+[Given("I have entered (.*) into the calculator")]
+        public void GivenIHaveEnteredSomethingIntoTheCalculator(int number)
+        {
+            firstNumber = number;
+        }
+
